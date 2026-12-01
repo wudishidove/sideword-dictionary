@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1795551462180,
+  "updatedAt": 1796156275871,
   "aliases": {
     "strove": [
       "strive"
@@ -388,6 +388,45 @@
     "riveting": [
       "rivet",
       "riveting"
+    ],
+    "decision-relevant": [
+      "decision-relevant"
+    ],
+    "hypothesis": [
+      "hypothesis"
+    ],
+    "hypotheses": [
+      "hypothesis"
+    ],
+    "lesson": [
+      "lesson"
+    ],
+    "lessons": [
+      "lesson"
+    ],
+    "lessoned": [
+      "lesson"
+    ],
+    "lessoning": [
+      "lesson"
+    ],
+    "preserve": [
+      "preserve"
+    ],
+    "preserves": [
+      "preserve"
+    ],
+    "preserved": [
+      "preserve"
+    ],
+    "preserving": [
+      "preserve"
+    ],
+    "relevant": [
+      "relevant"
+    ],
+    "verbose": [
+      "verbose"
     ]
   },
   "records": {
@@ -1688,6 +1727,149 @@
           "partOfSpeech": "adjective",
           "english": "Commanding the attention of spectators.",
           "chinese": "非常吸引觀眾注意力的；引人入勝的。"
+        }
+      ],
+      "example": null
+    },
+    "decision-relevant": {
+      "headword": "decision-relevant",
+      "ipa": null,
+      "gloss": "與決策有關的",
+      "source": "llm",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "english": "Having a bearing on a decision, especially by helping someone choose between possible actions.",
+          "chinese": "會影響決策，尤其是能幫助人在不同做法之間作出選擇的。"
+        }
+      ],
+      "example": {
+        "english": "The report focuses on decision-relevant information.",
+        "chinese": "這份報告著重於有助於決策的資訊。"
+      }
+    },
+    "hypothesis": {
+      "headword": "hypothesis",
+      "ipa": "/-əsəs/",
+      "gloss": "假說；假設",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "Used loosely, a tentative conjecture explaining an observation, phenomenon or scientific problem that can be tested by further observation, investigation and/or experimentation. As a scientific term of art, see the attached quotation. Compare to theory, and quotation given there.",
+          "chinese": "廣義指為了解釋觀察結果、現象或科學問題而提出的暫定推測，可透過進一步觀察、研究或實驗加以檢驗。作為嚴格的科學術語，其意義另見原詞條所附引文，並可與 theory 及該詞條的引文比較。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "(general) An assumption taken to be true for the purpose of argument or investigation.",
+          "chinese": "為了論證或研究，暫且當作真實的前提。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "(grammar) The antecedent of a conditional statement.",
+          "chinese": "條件句中表達條件的前件。"
+        }
+      ],
+      "example": null
+    },
+    "lesson": {
+      "headword": "lesson",
+      "ipa": "/ˈlɛsn̩/",
+      "gloss": "課；教訓",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "A section of learning or teaching into which a wider learning content is divided.",
+          "chinese": "從整體學習或教學內容中劃分出來的一個單元或一堂課。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "Something learned or to be learned.",
+          "chinese": "已經學到或需要學習的事物。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "Something that serves as a warning or encouragement.",
+          "chinese": "能讓人引以為戒或受到鼓勵的事物。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To give a lesson to; to teach.",
+          "chinese": "給某人上課；教導。"
+        }
+      ],
+      "example": {
+        "english": "I hope this accident taught you a lesson!",
+        "chinese": "希望這次意外讓你學到了教訓！"
+      }
+    },
+    "preserve": {
+      "headword": "preserve",
+      "ipa": "/pɹəˈzɜːv/",
+      "gloss": "保存；保護",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "english": "To protect; to keep from harm or injury.",
+          "chinese": "保護，使其免受傷害或損壞。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To save from decay by the use of some preservative substance, such as sugar or salt; to season and prepare (fruits, meat, etc.) for storage.",
+          "chinese": "用糖、鹽等防腐材料處理水果、肉類等食物，使其不易腐壞，便於保存。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A sweet spread made of any of a variety of fruits.",
+          "chinese": "用各種水果製成的甜味抹果醬。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A reservation, a nature preserve.",
+          "chinese": "為保護自然環境而劃設的保護區。"
+        }
+      ],
+      "example": null
+    },
+    "relevant": {
+      "headword": "relevant",
+      "ipa": "/ˈɹɛləvənt/",
+      "gloss": "相關的；切題的",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "english": "Directly related, connected, or pertinent to a topic.",
+          "chinese": "與某個主題有直接關聯，或切合該主題的。"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "english": "Not out of date; current.",
+          "chinese": "沒有過時、符合當前情況的。"
+        }
+      ],
+      "example": {
+        "english": "His mother provided some relevant background information concerning his medical condition.",
+        "chinese": "他母親提供了一些與他病情相關的背景資訊。"
+      }
+    },
+    "verbose": {
+      "headword": "verbose",
+      "ipa": "/vəˈbəʊs/",
+      "gloss": "冗長的；囉嗦的",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "english": "Abounding in words, containing more words than necessary; long-winded.",
+          "chinese": "用字過多，超出必要程度；冗長囉嗦的。"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "english": "Producing unusually detailed output for diagnostic purposes.",
+          "chinese": "為了診斷問題而輸出特別詳細資訊的。"
         }
       ],
       "example": null
