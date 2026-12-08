@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1796156275871,
+  "updatedAt": 1796761069048,
   "aliases": {
     "strove": [
       "strive"
@@ -427,6 +427,45 @@
     ],
     "verbose": [
       "verbose"
+    ],
+    "intellectual": [
+      "intellectual"
+    ],
+    "intellectuals": [
+      "intellectual"
+    ],
+    "property": [
+      "property"
+    ],
+    "properties": [
+      "property"
+    ],
+    "ordinarily": [
+      "ordinarily"
+    ],
+    "utilize": [
+      "utilize"
+    ],
+    "utilizes": [
+      "utilize"
+    ],
+    "utilized": [
+      "utilize"
+    ],
+    "utilizing": [
+      "utilize"
+    ],
+    "utilise": [
+      "utilize"
+    ],
+    "utilises": [
+      "utilize"
+    ],
+    "utilised": [
+      "utilize"
+    ],
+    "utilising": [
+      "utilize"
     ]
   },
   "records": {
@@ -1870,6 +1909,123 @@
           "partOfSpeech": "adjective",
           "english": "Producing unusually detailed output for diagnostic purposes.",
           "chinese": "為了診斷問題而輸出特別詳細資訊的。"
+        }
+      ],
+      "example": null
+    },
+    "intellectual": {
+      "headword": "intellectual",
+      "ipa": "/ˌɪntəˈlɛk(t)ʃʊəl/",
+      "gloss": "智力的；知識分子",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "An intelligent, learned person, especially one who discourses about learned matters.",
+          "chinese": "有學識、善於思考的人，尤其指經常討論學術或思想議題的知識分子。"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "english": "Belonging to, or performed by, the intellect; mental or cognitive.",
+          "chinese": "與智力有關，或運用思考與認知能力的。"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "english": "Endowed with intellect; having the power of understanding; having capacity for the higher forms of knowledge or thought; characterized by intelligence or mental capacity",
+          "chinese": "具有理解能力，能進行較深入的學習與思考；有才智的。"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "english": "Suitable for exercising the intellect; formed by, and existing for, the intellect alone; perceived by the intellect",
+          "chinese": "適合動腦思考，或由理智構思、僅能透過理智理解的。"
+        }
+      ],
+      "example": null
+    },
+    "property": {
+      "headword": "property",
+      "ipa": "/ˈpɹɒp.ət.i/",
+      "gloss": "財產；房地產；特性",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "Something that is owned.",
+          "chinese": "某人所擁有的東西；財產。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A piece of real estate, such as a parcel of land.",
+          "chinese": "一處房地產，例如一塊土地。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "An attribute or abstract quality associated with an individual, object or concept.",
+          "chinese": "某個人、物品或概念所具有的特徵或抽象性質。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "An editable or read-only parameter associated with an application, component or class, or the value of such a parameter.",
+          "chinese": "應用程式、元件或類別中可供設定或讀取的屬性，或該屬性的值。"
+        }
+      ],
+      "example": {
+        "english": "There is a large house on the property.",
+        "chinese": "那塊地上有一棟大房子。"
+      }
+    },
+    "ordinarily": {
+      "headword": "ordinarily",
+      "ipa": "/ɔːdɪˈnæɹɪli/",
+      "gloss": "通常；照常",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "adverb",
+          "english": "In accordance with normal custom or routine; as a matter of established occurrence.",
+          "chinese": "依照平常的習慣或既定慣例。"
+        },
+        {
+          "partOfSpeech": "adverb",
+          "english": "Usually or as a general rule; commonly.",
+          "chinese": "通常；一般來說。"
+        },
+        {
+          "partOfSpeech": "adverb",
+          "english": "In the usual manner; unexceptionally.",
+          "chinese": "以平常、沒有特別之處的方式。"
+        }
+      ],
+      "example": {
+        "english": "Ordinarily I go to the match on a Saturday.",
+        "chinese": "我通常星期六去看比賽。"
+      }
+    },
+    "utilize": {
+      "headword": "utilize",
+      "ipa": "/ˈjuːtɨlaɪz/",
+      "gloss": "利用；運用",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "english": "To make use of; to use.",
+          "chinese": "使用；利用。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To make useful; to find a practical use for.",
+          "chinese": "使某物派上用場；找出它的實際用途。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To make best use of; to use to its fullest extent, potential, or ability.",
+          "chinese": "充分利用，發揮最大的效用、潛力或能力。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To make do with; to use in manner different from that originally intended",
+          "chinese": "將就使用；以不同於原本設計用途的方式來使用。"
         }
       ],
       "example": null
