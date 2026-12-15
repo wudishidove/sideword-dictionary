@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1796761069048,
+  "updatedAt": 1797365906466,
   "aliases": {
     "strove": [
       "strive"
@@ -466,6 +466,73 @@
     ],
     "utilising": [
       "utilize"
+    ],
+    "suit": [
+      "suit"
+    ],
+    "suits": [
+      "suit"
+    ],
+    "suited": [
+      "suit"
+    ],
+    "suiting": [
+      "suit"
+    ],
+    "odds": [
+      "odds",
+      "odd"
+    ],
+    "odd": [
+      "odd"
+    ],
+    "champ": [
+      "champ"
+    ],
+    "champs": [
+      "champ"
+    ],
+    "champed": [
+      "champ"
+    ],
+    "champing": [
+      "champ"
+    ],
+    "fairy": [
+      "fairy"
+    ],
+    "fairies": [
+      "fairy"
+    ],
+    "faery": [
+      "fairy"
+    ],
+    "faeries": [
+      "fairy"
+    ],
+    "claw": [
+      "claw"
+    ],
+    "claws": [
+      "claw"
+    ],
+    "clawed": [
+      "claw"
+    ],
+    "clawing": [
+      "claw"
+    ],
+    "menace": [
+      "menace"
+    ],
+    "menaces": [
+      "menace"
+    ],
+    "menaced": [
+      "menace"
+    ],
+    "menacing": [
+      "menace"
     ]
   },
   "records": {
@@ -2026,6 +2093,195 @@
           "partOfSpeech": "verb",
           "english": "To make do with; to use in manner different from that originally intended",
           "chinese": "將就使用；以不同於原本設計用途的方式來使用。"
+        }
+      ],
+      "example": null
+    },
+    "suit": {
+      "headword": "suit",
+      "ipa": "/suːt/",
+      "gloss": "西裝；適合",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "A set of clothes to be worn together, now especially a man's matching jacket and trousers (also business suit or lounge suit), or a similar outfit for a woman.",
+          "chinese": "成套穿著的服裝，現多指男性的西裝外套與長褲，或女性的類似套裝。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "The attempt to gain an end by legal process; a process instituted in a court of law for the recovery of a right or claim; a lawsuit.",
+          "chinese": "為主張權利或提出請求而向法院提起的訴訟。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "Each of the sets of a pack of cards distinguished by color and/or specific emblems, such as the spades, hearts, diamonds or clubs of traditional Anglo, Hispanic and French playing cards.",
+          "chinese": "紙牌依顏色或圖案區分的花色，例如黑桃、紅心、方塊與梅花。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "(said of clothes, hairstyle or other fashion item) To be suitable or apt for one's image.",
+          "chinese": "衣服、髮型或其他時尚單品適合某人的形象，讓人穿戴起來好看。"
+        }
+      ],
+      "example": {
+        "english": "That new top suits you. Where did you buy it?",
+        "chinese": "那件新上衣很適合你。你在哪裡買的？"
+      }
+    },
+    "odds": {
+      "headword": "odds",
+      "ipa": "/ɑːdz/",
+      "gloss": "機率；賠率",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "The ratio of the probability of an event happening to that of it not happening.",
+          "chinese": "某事件發生的機率與不發生的機率之比。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "The ratio of winnings to stake in betting situations.",
+          "chinese": "賭博時可贏得的金額與下注金額之比，也就是賠率。"
+        }
+      ],
+      "example": null
+    },
+    "odd": {
+      "headword": "odd",
+      "ipa": "/ɑːd/",
+      "gloss": "奇數；零星剩餘物",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "(diminutive) An odd number.",
+          "chinese": "奇數的非正式說法。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "Something left over, not forming part of a set.",
+          "chinese": "剩下來、無法湊成一套的零星物品。"
+        }
+      ],
+      "example": null
+    },
+    "champ": {
+      "headword": "champ",
+      "ipa": "/tʃæmp/",
+      "gloss": "冠軍；大聲嚼咬",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "An ongoing winner in a game or contest.",
+          "chinese": "在比賽或競賽中保有冠軍頭銜的人。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "Buddy, sport, mate (as a term of address)",
+          "chinese": "稱呼別人的親切用語，相當於「老兄」或「小子」。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To bite or chew, especially noisily or impatiently.",
+          "chinese": "咬或咀嚼，尤指嚼得很大聲或顯得急躁。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A meal of mashed potatoes and scallions",
+          "chinese": "用馬鈴薯泥和青蔥做成的料理。"
+        }
+      ],
+      "example": {
+        "english": "Whatcha doing, champ?",
+        "chinese": "小子，你在忙什麼呀？"
+      }
+    },
+    "fairy": {
+      "headword": "fairy",
+      "ipa": "/ˈferi/",
+      "gloss": "小仙子；精靈",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "A mythical being with magical powers, known in many sizes and descriptions, although often depicted in modern illustrations only as a small sprite with gauze-like wings, and revered in some modern forms of paganism.",
+          "chinese": "傳說中具有魔法的生物，形貌與大小各異；現代插畫常畫成長著薄翅的小精靈，部分現代異教信仰也會敬奉牠們。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "The realm of faerie; enchantment, illusion.",
+          "chinese": "精靈的國度；魔法或幻象。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "An enchantress, or creature of overpowering charm.",
+          "chinese": "女巫，或魅力令人難以抗拒的生物。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A male homosexual, especially one who is effeminate.",
+          "chinese": "對男同性戀者，尤其是氣質陰柔者的貶抑稱呼。"
+        }
+      ],
+      "example": null
+    },
+    "claw": {
+      "headword": "claw",
+      "ipa": "/klɔː/",
+      "gloss": "爪子；抓撕",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "A curved, pointed horny nail on each digit of the foot of a mammal, reptile, or bird.",
+          "chinese": "哺乳類、爬蟲類或鳥類腳趾上彎曲而尖銳的角質爪。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "The pincer (chela) of a crustacean or other arthropod.",
+          "chinese": "甲殼類或其他節肢動物用來夾取東西的螯。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A mechanical device resembling a claw, used for gripping or lifting.",
+          "chinese": "形狀像爪子、用來夾住或提起物品的機械裝置。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To scratch or to tear at.",
+          "chinese": "用爪子或指甲抓、撕。"
+        }
+      ],
+      "example": null
+    },
+    "menace": {
+      "headword": "menace",
+      "ipa": "/ˈmɛnɪs/",
+      "gloss": "威脅；惹事的人或事物",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "A perceived threat or danger.",
+          "chinese": "被認為可能帶來危害的威脅或危險。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "An annoying and bothersome person or thing.",
+          "chinese": "令人厭煩或困擾的人或事物。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To make threats against (someone); to intimidate.",
+          "chinese": "對某人發出威脅，使對方感到害怕。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To endanger (someone or something); to imperil or jeopardize.",
+          "chinese": "使某人或某物陷入危險。"
         }
       ],
       "example": null
