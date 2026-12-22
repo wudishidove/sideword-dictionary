@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1797365906466,
+  "updatedAt": 1797970653863,
   "aliases": {
     "strove": [
       "strive"
@@ -533,6 +533,18 @@
     ],
     "menacing": [
       "menace"
+    ],
+    "itch": [
+      "itch"
+    ],
+    "itches": [
+      "itch"
+    ],
+    "itched": [
+      "itch"
+    ],
+    "itching": [
+      "itch"
     ]
   },
   "records": {
@@ -2285,6 +2297,38 @@
         }
       ],
       "example": null
+    },
+    "itch": {
+      "headword": "itch",
+      "ipa": "/ɪt͡ʃ/",
+      "gloss": "癢；渴望",
+      "source": "dictionary",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "english": "A sensation felt on an area of the skin that causes a person or animal to want to scratch.",
+          "chinese": "皮膚上讓人或動物想抓的癢感。"
+        },
+        {
+          "partOfSpeech": "noun",
+          "english": "A constant teasing desire or want.",
+          "chinese": "一直縈繞心頭、讓人心癢難耐的渴望。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To feel itchy; to feel a need to be scratched.",
+          "chinese": "覺得癢，想要抓一抓。"
+        },
+        {
+          "partOfSpeech": "verb",
+          "english": "To have a constant, teasing urge; to feel strongly motivated; to want or desire something.",
+          "chinese": "一直很想做某件事，渴望得心癢難耐。"
+        }
+      ],
+      "example": {
+        "english": "He started learning to drive and he has been itching for opportunities to practice ever since.",
+        "chinese": "他開始學開車後，就一直迫不及待地想找機會練習。"
+      }
     }
   }
 }
